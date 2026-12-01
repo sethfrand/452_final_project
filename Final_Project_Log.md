@@ -7,4 +7,6 @@
 | 11/24/2026 | data cleaning | .75   |
 | 11/25/2026 | setting up local agent | 1.5   |
 | 11/27/2026 | research, data cleaning  | 1.5   |
-| **Total**  |                                           | **7.5** |
+| 11/30/2026 | research, data cleaning  | 1.5   |
+| 12/1/2026 | creating docker container and planning  | 1.5   |
+| **Total**  |                                           | **11** |
