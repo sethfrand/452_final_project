@@ -9,4 +9,5 @@
 | 11/27/2026 | research, data cleaning  | 1.5   |
 | 11/30/2026 | research, data cleaning  | 1.5   |
 | 12/1/2026 | creating docker container and planning  | 3   |
-| **Total**  |                                           | **12.5** |
+| 12/2/2026 | creating docker container and planning  | 4.5   |
+| **Total**  |                                           | **17** |
