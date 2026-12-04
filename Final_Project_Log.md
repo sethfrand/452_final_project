@@ -10,4 +10,5 @@
 | 11/30/2026 | research, data cleaning  | 1.5   |
 | 12/1/2026 | creating docker container and planning  | 3   |
 | 12/2/2026 | setting up server, debugging and running tests| 4.5   |
-| **Total**  |                                           | **17** |
+| 12/3/2026 | fixing hardware and setup| 4.5   |
+| **Total**  |                                           | **21.5** |
