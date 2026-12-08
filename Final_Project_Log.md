@@ -12,4 +12,6 @@
 | 12/2/2026 | setting up server, debugging and running tests| 4.5   |
 | 12/3/2026 | fixing hardware and setup| 4.5   |
 | 12/4/2026 | debugging web and upload| 1.5   |
-| **Total**  |                                           | **23** |
+| 12/7/2026 | data cleaning | 1.5   |
+| 12/8/2026 | data cleaning and debugging| 1.5   |
+| **Total**  |                                           | **26** |
