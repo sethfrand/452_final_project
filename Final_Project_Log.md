@@ -14,5 +14,5 @@
 | 12/4/2026 | debugging web and upload| 1.5   |
 | 12/7/2026 | data cleaning | 1.5   |
 | 12/8/2026 | data cleaning and debugging| 1.5   |
-| 12/9/2026 | data cleaning and debugging| 1.5   |
-| **Total**  |                                           | **27.5** |
+| 12/9/2026 | data cleaning and debugging, presenting, filling out report | 3   |
+| **Total**  |                                           | **29** |
